@@ -107,8 +107,8 @@
 
 ### Creation d'un nouveau utilisateur
 ```sudo adduser toto```
-### Creattion groupe, "newbies"
-```sudo groupadd newbies```
-```sudo usermod -aG newbies toto``` 
+### Creation groupe, "newbies" et attribuer à Toto au groupe créé
+- ```sudo groupadd newbies```
+- ```sudo usermod -aG newbies toto``` 
  
  
