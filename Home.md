@@ -105,8 +105,6 @@
 ### `sudo apt-get remove <paquet>`
 - Supprime un paquet installé.
 
-N'hésitez pas à personnaliser cette documentation et à l'enrichir avec d'autres commandes Linux importantes que vous souhaitez mémoriser.
-
 sudo usermod -aG newbies toto
 sudo chown toto nom_du_fichier
 sudo chown :newbies nom_du_fichier
