@@ -1,6 +1,4 @@
 # Commandes Linux de bases à connaitre 
-# Commandes Linux à Mémoriser
-
 ## Commandes de Base
 
 ### `pwd`
