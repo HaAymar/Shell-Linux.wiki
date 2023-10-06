@@ -1,7 +1,7 @@
 # Commandes Linux de bases à connaitre 
-# Réponses aux questions sur les commandes Linux
+### Réponses aux questions sur les commandes Linux
 
-## Comment afficher la liste des fichiers dans un répertoire, y compris ceux qui commencent par un point (fichiers cachés)?
+#### Comment afficher la liste des fichiers dans un répertoire, y compris ceux qui commencent par un point (fichiers cachés)?
 
 Utilisez la commande `ls -a` pour afficher la liste des fichiers dans un répertoire, y compris les fichiers cachés (ceux qui commencent par un point).
 
