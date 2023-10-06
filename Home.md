@@ -1,6 +1,4 @@
-# Commandes Linux de bases à connaitre 
-## Commandes de Base
-
+# Commandes Linux de base à connaitre 
 ### `pwd`
 - Affiche le répertoire de travail actuel.
 
