@@ -105,8 +105,10 @@
 ### `sudo apt-get remove <paquet>`
 - Supprime un paquet installé.
 
-sudo usermod -aG newbies toto
-sudo chown toto nom_du_fichier
-sudo chown :newbies nom_du_fichier
-chmod 640 nom_du_fichier
-umask 022
+### Creation d'un nouveau utilisateur
+```sudo adduser toto```
+### Creattion groupe, "newbies"
+```sudo groupadd newbies```
+```sudo usermod -aG newbies toto``` 
+ 
+ 
